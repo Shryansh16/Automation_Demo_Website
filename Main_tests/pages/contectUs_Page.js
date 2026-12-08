@@ -6,7 +6,7 @@ export class ContactUs {
     this.contactusButton = page.locator('a[href="/contact_us"]');
     this.VerifyGetinTouch = page.locator(".contact-form>.title.text-center");
     this.fillname = page.locator('[data-qa="name"]');
-    this.Email = page.locator('[data-qa="email"]');
+    this.Email = page.locator('[data-qa="email"]');//
     this.subject = page.locator('[data-qa="subject"]');
     this.Message = page.locator('[data-qa="message"]');
     this.upload = page.locator('input[type="file"]');
@@ -36,6 +36,7 @@ export class ContactUs {
     await this.submitbutton.click();
   }
 
+
   //     async submit() {
   //     this.page.once('dialog', async dialog => {
   //         console.log('DIALOG APPEARED');
@@ -46,6 +47,7 @@ export class ContactUs {
   //     await this.submitbutton.click();
   //     console.log('SUBMIT CLICK COMPLETED');
   // }
+
 
   async verifySuccessMessage() {
     await expect(this.successMessage).toHaveText(
